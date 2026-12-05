@@ -1,0 +1,10 @@
+{
+  "schema": "synth.project/v2",
+  "name": "skid-mod-oil-press",
+  "domain": "made_world",
+  "entity_iri": "https://qualia.poiesis.org/entities/skid-mod-oil-press",
+  "entry_source": "source/skid-mod-oil-press.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0"
+}

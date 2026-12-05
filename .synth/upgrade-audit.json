@@ -1,0 +1,388 @@
+{
+  "slug": "skid-mod-oil-press",
+  "root_kind": "poiesis",
+  "local_path": "C:\\github\\poiesis\\skid-mod-oil-press",
+  "target_github_repo": "https://github.com/qualia-poiesis/skid-mod-oil-press",
+  "family_id": "modular_iso20_skid",
+  "batch_wave": "Wave 5 — ISO-20 Modular Skids & Synfuel Process Twins",
+  "involves_human_beings": true,
+  "domain_boundary_flag": false,
+  "git": {
+    "initialized": false,
+    "commits": 0,
+    "remote_url": "",
+    "on_github_public": false,
+    "dirty_count": 0,
+    "dirty_sample": []
+  },
+  "webizen_website_consumers": [],
+  "deliverables": {
+    "manifest_q42_yaml": true,
+    "n3_count": 2,
+    "shacl_count": 1,
+    "shex_count": 0,
+    "hmc_count": 1,
+    "hmc_details": [
+      {
+        "file": "skid-mod-oil-press.hmc",
+        "bytes": 5160045,
+        "mib": 4.92,
+        "exceeds_cf_25mib": false,
+        "valid_qbdl": true,
+        "entry_count": 18,
+        "version": 1,
+        "flags": 1,
+        "index_bytes": 7277,
+        "crc32c_hex": "0xb68052e8"
+      }
+    ],
+    "d10_top_count": 2,
+    "d10_details": [
+      {
+        "file": "skid-mod-oil-press-pbr.10d",
+        "bytes": 68096,
+        "valid_magic": true,
+        "header_version": 2,
+        "section_types": [
+          "QuantizedMesh",
+          "ProvenanceSidecar",
+          "FieldSidecar",
+          "Topology",
+          "SpatialIndex",
+          "SurfaceReading(VertexRGBA)",
+          "Materials(MAT4)",
+          "TextureCoordinates(UV01)",
+          "ManifoldIdentityV2(MID2)",
+          "SkeletalAnimation(SKL)",
+          "EntityOntology(EONT)",
+          "ProceduralSynthesis(PROC)"
+        ],
+        "mid2_fields": [
+          "FRM1_NRM1(0x0200)",
+          "CBLD_RDF(0x0305)",
+          "MSTR_L0_L6(0x0304)",
+          "HOLO_PHASE(0x0306)",
+          "CBLD_RDF(0x0305)",
+          "CBLD_RDF(0x0305)",
+          "CBLD_RDF(0x0305)"
+        ],
+        "has_holo_0x0306": true,
+        "has_mstr_0x0304": true,
+        "has_cbld_0x0305": true,
+        "has_gtop_0x0300": false,
+        "has_aref_0x0301": false,
+        "has_inst_0x0303": false,
+        "has_uv01": true,
+        "has_materials": true,
+        "has_vertex_rgba": true,
+        "has_skl": true,
+        "skl_magic": "SKL2",
+        "has_eont_17": true,
+        "eont_affordance_count": 3,
+        "has_proc_18": true,
+        "vertices": 186,
+        "triangles": 320,
+        "bbox_min": [
+          -0.86,
+          0.0,
+          -1.02
+        ],
+        "bbox_max": [
+          0.86,
+          1.95,
+          1.02
+        ],
+        "bbox_extents_m": [
+          1.72,
+          1.95,
+          2.04
+        ],
+        "bbox_diagonal_m": 3.3049,
+        "flags": 1,
+        "materials_element_count": 0,
+        "mid2_coordinates_10d": [
+          0.0,
+          3.0,
+          2.0,
+          0.0,
+          0.975,
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          0.5
+        ]
+      },
+      {
+        "file": "skid-mod-oil-press.10d",
+        "bytes": 68096,
+        "valid_magic": true,
+        "header_version": 2,
+        "section_types": [
+          "QuantizedMesh",
+          "ProvenanceSidecar",
+          "FieldSidecar",
+          "Topology",
+          "SpatialIndex",
+          "SurfaceReading(VertexRGBA)",
+          "Materials(MAT4)",
+          "TextureCoordinates(UV01)",
+          "ManifoldIdentityV2(MID2)",
+          "SkeletalAnimation(SKL)",
+          "EntityOntology(EONT)",
+          "ProceduralSynthesis(PROC)"
+        ],
+        "mid2_fields": [
+          "FRM1_NRM1(0x0200)",
+          "CBLD_RDF(0x0305)",
+          "MSTR_L0_L6(0x0304)",
+          "HOLO_PHASE(0x0306)",
+          "CBLD_RDF(0x0305)",
+          "CBLD_RDF(0x0305)",
+          "CBLD_RDF(0x0305)"
+        ],
+        "has_holo_0x0306": true,
+        "has_mstr_0x0304": true,
+        "has_cbld_0x0305": true,
+        "has_gtop_0x0300": false,
+        "has_aref_0x0301": false,
+        "has_inst_0x0303": false,
+        "has_uv01": true,
+        "has_materials": true,
+        "has_vertex_rgba": true,
+        "has_skl": true,
+        "skl_magic": "SKL2",
+        "has_eont_17": true,
+        "eont_affordance_count": 3,
+        "has_proc_18": true,
+        "vertices": 186,
+        "triangles": 320,
+        "bbox_min": [
+          -0.86,
+          0.0,
+          -1.02
+        ],
+        "bbox_max": [
+          0.86,
+          1.95,
+          1.02
+        ],
+        "bbox_extents_m": [
+          1.72,
+          1.95,
+          2.04
+        ],
+        "bbox_diagonal_m": 3.3049,
+        "flags": 1,
+        "materials_element_count": 0,
+        "mid2_coordinates_10d": [
+          0.0,
+          3.0,
+          2.0,
+          0.0,
+          0.975,
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          0.5
+        ]
+      }
+    ],
+    "lod_count": 3,
+    "q42_files": [
+      "artefact.q42",
+      "index.q42",
+      "skid-mod-oil-press-gtop.q42"
+    ],
+    "m64_count": 1,
+    "emf_count": 1,
+    "qac_count": 0,
+    "actuation_vibe": true,
+    "claims_dossier": false,
+    "synth_verify_outputs_status": "fail"
+  },
+  "vibe_metrics": {
+    "primary_vibe": "skid-mod-oil-press.vibe",
+    "bytes": 19205,
+    "invoke_count": 40,
+    "distinct_morphisms": [
+      "hypermedia.electromagnetics.compile_emf",
+      "hypermedia.electromagnetics.render_spectral_slice",
+      "hypermedia.geodesy.compile_m64",
+      "hypermedia.kinetics.bind_skin_and_morphs",
+      "hypermedia.kinetics.compile_skl2_rig",
+      "hypermedia.kinetics.evaluate_nla_channelbag",
+      "hypermedia.kinetics.interpolate_motor_fti",
+      "hypermedia.kinetics.solve_two_bone_ik",
+      "hypermedia.kinetics.step_cartoon_kinetics",
+      "hypermedia.kinetics.step_island_xpbd",
+      "hypermedia.manifold.compile_10d_pbr",
+      "hypermedia.manifold.loft",
+      "hypermedia.manifold.simplify",
+      "hypermedia.manifold.sweep_assembly_profile",
+      "hypermedia.radiance.encode_rgba_png",
+      "hypermedia.surface.compile_bsdf_graph",
+      "hypermedia.surface.compute_mikktspace",
+      "hypermedia.surface.pack_pbr_set",
+      "hypermedia.surface.synthesize_maps",
+      "hypermedia.surface.unwrap_slim",
+      "qualia.manifold.compile_ssm1_and_eont_affordances",
+      "qualia.topology.harbour_gtop_geometry_graphs"
+    ]
+  },
+  "ontology_status": {
+    "has_strata_l0_l6": true,
+    "has_l6_quantum_physics": true,
+    "has_coordinates_10d": false,
+    "has_3_delivery_profiles": false,
+    "has_bom_components": false,
+    "has_ports": false,
+    "uses_owl": false,
+    "has_qudt": true,
+    "has_selfhood_agency": false,
+    "has_solid_exit_metadata": false,
+    "colab_high_ram_burst_candidate": true,
+    "recommended_lod_cloud_ontologies": [
+      {
+        "id": "bioportal-chebi",
+        "name": "Chemical entities of biological interest",
+        "tier": "T1_DirectQ42Ready",
+        "uses_owl": true,
+        "owl_policy": "migrate_owl_to_shacl_strip_thing",
+        "triples": 1573682,
+        "human": false,
+        "colab_burst": true
+      },
+      {
+        "id": "bioportal-mat",
+        "name": "Minimal anatomical terminology",
+        "tier": "T3_BioPortalApiReady",
+        "uses_owl": true,
+        "owl_policy": "migrate_owl_to_shacl_strip_thing",
+        "triples": 4430,
+        "human": true,
+        "colab_burst": false
+      },
+      {
+        "id": "enipedia",
+        "name": "Enipedia - Energy Industry Data",
+        "tier": "T1_DirectQ42Ready",
+        "uses_owl": false,
+        "owl_policy": "partition_human_and_natural_no_owl_thing",
+        "triples": 4180734,
+        "human": false,
+        "colab_burst": true
+      },
+      {
+        "id": "artxscienceinternational-wikidata",
+        "name": "Wikidata entry for Art × Science International",
+        "tier": "T1_DirectQ42Ready",
+        "uses_owl": false,
+        "owl_policy": "partition_human_and_natural_no_owl_thing",
+        "triples": 32,
+        "human": false,
+        "colab_burst": false
+      },
+      {
+        "id": "dbpedia",
+        "name": "DBpedia",
+        "tier": "T1_DirectQ42Ready",
+        "uses_owl": true,
+        "owl_policy": "partition_human_and_natural_to_shacl_retain_made_owl",
+        "triples": 9500000000,
+        "human": true,
+        "colab_burst": true
+      }
+    ]
+  },
+  "semantic_spatial_and_boundary_schema": {
+    "has_gtop_in_10d": false,
+    "is_terrain_or_hydrology_substrate": false,
+    "role_summary": "Built-Environment Footprint, Enclosure, Accessibility & Utility-Port Boundary Descriptor — enables automated site placement on terrain, NavMesh stitching, utility network hookup, and civics scripting.",
+    "boundary_and_spatial_contracts": [
+      "**Foundation Footprint, Leveling & Subsurface Interface (`RCC8` + `.m64`):** basal contact polygon at `y = 0.0 m`, max allowable natural ground slope before pier/pad grading (`hermite_corridor_cut_fill`), and subterranean footing/earthing/pipe trench depth.",
+      "**Interior / Verandah / Exterior Topological Enclosure (`verify_cavity_enclosure_witness`):** weatherproof interior room cells, covered threshold/verandah transition zones, and acoustic/thermal insulation boundary.",
+      "**Accessible Circulation & Maintenance Keep-Out Envelopes (`audit_assembly_clearance` + `navigate_funnel_orca`):** wheelchair-accessible `>= 0.92 m` doorway portals, `1.5 m` turning circles, door/shutter swing arcs, and crane/forklift service clearance.",
+      "**Typed Utility & Modular Docking Sockets (`GTOP` `0x0300` 0-cells + `ports:`):** exact 3D socket frames + normals for AC/DC microgrid bus, potable/rainwater supply, greywater/blackwater manifold, synfuel/process pipes, ISO-20 twistlock corners (stacking/butting), and mesh-telemetry backhaul."
+    ],
+    "required_spatial_semantic_upgrade": "**[Structured Semantic Spatial & Boundary Description (`GTOP` `0x0300` + `RCC8` `.q42`)]** Seal anchored `GTOP` geometry-topology graph (`qualia.topology.harbour_gtop_geometry_graphs`, currently `GTOP=False`) + `RCC8`/situated spatial predicates (`qualia.q42.encode_spatial_predicates_and_situated_place_time`) encoding footprints, horizon/enclosure boundaries, clearance zones, NavMesh portals, and 3D socket anchors for deterministic VibeScript/SHACL scripting."
+  },
+  "responsive_ecology_botany_variants_and_foliage": {
+    "q42_interaction_vault": "dist/artefact.q42",
+    "has_responsive_n3_rules": false,
+    "responsive_environment_rules": [
+      "**Responsive Human-Environment & Microgrid/Water Coupling (`N3Logic` in `artefact.q42`):** React declaratively to natural-person proximity/occupancy (threshold lighting, accessible door assist, acoustic damping), weather/environmental fields (rainwater roof-harvest flow into tank `.q42`, solar `.emf` irradiance -> battery SOC, high-wind awning/rotor safehold), and terrain contact (vehicle tire rutting/grass depression)."
+    ],
+    "bookmarks_pinned_count": 0,
+    "has_cached_ala_gbif_json": false,
+    "has_taxonomic_backbone_iris": false,
+    "has_austraits_ala_in_ontology": false,
+    "online_dataset_sources": [],
+    "has_twin_family_variants": false,
+    "has_proc_section_18": true,
+    "uses_single_fixed_seed_bake": false,
+    "variant_and_cohort_specification": "Optional operational state / configuration variants via `IOVR` (`0x0302`) instance overrides (`new`, `weathered`, `deployed`, `stowed`).",
+    "foliage_and_terminal_branching_diagnosis": {
+      "applicable": false
+    },
+    "required_ecology_botany_foliage_upgrades": [
+      "**[Responsive Environmental & Cross-Entity Logic (`dist/artefact.q42` inside `.hmc`)]** Author zero-heap `N3Logic` (`SLG-VM`) interaction rules in `ontology/` -> `dist/artefact.q42` coupling `GTOP`/`RCC8` contact, `EONT` affordances, and `actuation.vibe` (e.g., walk-through grass parting, herbivore grazing morph + physiological regrowth, perching/browsing, weather/soil/microgrid feedback)."
+    ]
+  },
+  "kinetics_triggers_macros_and_llm_prep": {
+    "current_skl_in_10d": true,
+    "current_eont_in_10d": true,
+    "current_mrp1_in_10d": false,
+    "actuation_vibe_status": "stub_only",
+    "actuation_vibe_bytes": 921,
+    "has_canonical_event_hooks": false,
+    "rigging_specification": "Industrial ISO-20 process-skid SKL2 rig (`compile_skl2_rig`): `iso_corner_castings_root` ( crane/forklift lift points), `service_access_doors_l/r` (hinged 110 deg), `manifold_isolation_valves` (rotary quarter-turn), `cooling_fan_impeller` (revolute spin), `pressure_relief_damper`, and `status_beacon_stack` (emissive state).",
+    "required_animation_clips": [
+      "idle_standby_telemetry",
+      "cold_start_pump_and_fan_ramp",
+      "steady_state_process_flow_hum",
+      "service_doors_open_inspection",
+      "emergency_isolation_valve_shutoff"
+    ],
+    "required_triggers": [
+      "trigger.inlet_port_feed_connected (typed `ports:` handshake valid -> enable `macro.cold_start_skid`)",
+      "trigger.overtemp_or_overpressure (`temp_c` / `kpa` > QUDT SHACL ceiling -> auto-fire `emergency_isolation_valve_shutoff`)",
+      "trigger.maintenance_wear_threshold (`InstanceState64.wear > 0.75` -> illuminate amber service beacon & open inspection work-order)"
+    ],
+    "required_macros": [
+      "macro.cold_start_to_steady_state: verify SHACL port preconditions -> open inlet valves -> ramp fan/pump -> latch green run state",
+      "macro.safe_lockout_tagout_service: ramp down -> close isolation valves -> vent residual pressure -> unlock & swing open service doors"
+    ],
+    "tiny_llm_preparation": {
+      "in_scope_now": "Preparation & deterministic interface sealing ONLY (tiny `.p64` model weights remain separate).",
+      "eont_section_17_required": true,
+      "ethogram_ai_tool_projection": "Invoke `qualia.twin.evaluate_ethogram_and_entity_affordance` with `export_ai_tools: true` so every `AffordanceBinaryRecord` (`action_id`, preconditions, state deltas, `animation_clip_id`) exports a deterministic tool/macro descriptor.",
+      "governed_decode_grammar": "Pin stable 64-bit `action_id` & `macro_id` symbols in `ontology/*.n3` so a future tiny `.p64` model (`infer.decode.governed_token_step`) selects only valid, grammar-constrained action/macro IDs — never raw joint floats.",
+      "compact_state_observation": "Expose `summarize_observation(instance_state_64)` in `source/actuation.vibe` emitting <= 16 named semantic slots (< 128 tokens) for tiny-LLM context windows.",
+      "shacl_deontic_firewall": "Gate every LLM-proposed trigger/macro through `shacl_credential_gate` + `deontic_govern` (`qualia-agency.shacl.ttl`) before `QualiaPortal` executes any `SKL2` motor or port mutation."
+    },
+    "required_behavior_upgrades": [
+      "**[Runtime Scripting & Macros (`source/actuation.vibe`)]** Upgrade `actuation.vibe` (currently `stub_only`, `921 B`) to implement `on_spawn`, `on_tick`, `on_trigger`, `on_macro`, and `summarize_observation` driving `SKL2` clips `['idle_standby_telemetry', 'cold_start_pump_and_fan_ramp', 'steady_state_process_flow_hum']`.",
+      "**[Tiny-LLM (`.p64`) Readiness Contract]** Project `export_ai_tools: true` (`qualia.twin.evaluate_ethogram_and_entity_affordance`) + grammar-constrained `action_id`/`macro_id` lexicon and SHACL/deontic firewall hooks so a future tiny `.p64` model can safely trigger macros without re-authoring the asset."
+    ]
+  },
+  "required_updates": [
+    "**[Structured Semantic Spatial & Boundary Description (`GTOP` `0x0300` + `RCC8` `.q42`)]** Seal anchored `GTOP` geometry-topology graph (`qualia.topology.harbour_gtop_geometry_graphs`, currently `GTOP=False`) + `RCC8`/situated spatial predicates (`qualia.q42.encode_spatial_predicates_and_situated_place_time`) encoding footprints, horizon/enclosure boundaries, clearance zones, NavMesh portals, and 3D socket anchors for deterministic VibeScript/SHACL scripting.",
+    "**[Responsive Environmental & Cross-Entity Logic (`dist/artefact.q42` inside `.hmc`)]** Author zero-heap `N3Logic` (`SLG-VM`) interaction rules in `ontology/` -> `dist/artefact.q42` coupling `GTOP`/`RCC8` contact, `EONT` affordances, and `actuation.vibe` (e.g., walk-through grass parting, herbivore grazing morph + physiological regrowth, perching/browsing, weather/soil/microgrid feedback).",
+    "**[Runtime Scripting & Macros (`source/actuation.vibe`)]** Upgrade `actuation.vibe` (currently `stub_only`, `921 B`) to implement `on_spawn`, `on_tick`, `on_trigger`, `on_macro`, and `summarize_observation` driving `SKL2` clips `['idle_standby_telemetry', 'cold_start_pump_and_fan_ramp', 'steady_state_process_flow_hum']`.",
+    "**[Tiny-LLM (`.p64`) Readiness Contract]** Project `export_ai_tools: true` (`qualia.twin.evaluate_ethogram_and_entity_affordance`) + grammar-constrained `action_id`/`macro_id` lexicon and SHACL/deontic firewall hooks so a future tiny `.p64` model can safely trigger macros without re-authoring the asset.",
+    "**[10D Coordinates]** Add `coordinates_10d: [q, v, w, x, y, z, t, alpha, mu, sigma]` in `manifest.q42.yaml`.",
+    "**[Three Delivery Profiles (`FILM` / `GAME` / `TOON`)]** Declare distinct `film`, `open_world_game`, and `cartoon` delivery profiles in `manifest.q42.yaml` (`ID-04`).",
+    "**[Hierarchical Component/Organ BOM]** Populate `components:` (for `poiesis`) or `organs:`/`anatomical_parts:` (for `intenteco`) with distinct part DIDs (`REQ-MADE-001`).",
+    "**[Epistemic Zone & Commons Policy Fix]** Change `epistemic_zone: \"fiction\"` / `fiction: true` to `epistemic_zone: \"reality\"` (`fiction: false`) and declare `licence_policy: \"PermissiveCommons\"`.",
+    "**[Human-Being Ontology Grounding (`involvesHumanBeings: true`)]** Bind operator/occupant/steward affordances and safety/ergonomic clearances to `qualiaDB/core-ontologies/selfhood.n3`, `agency.n3`, and `qualia-agency.shacl.ttl`.",
+    "**[Git Init & Clean v1 Release]** Initialize Git repository (`main` branch), add `.gitignore`, set `origin` to `https://github.com/qualia-poiesis/skid-mod-oil-press.git`, and push single clean post-upgrade commit."
+  ],
+  "desirable_updates": [
+    "**[Typed Functional Ports (`REQ-MADE-006`)]** Declare electrical, fluid/water, thermal, mechanical, and data/telemetry `ports:` with QUDT rated capacities.",
+    "**[W3C Solid Exit Strategy Metadata]** Add W3C Solid Pod export mappings (`solid:TypeIndex`, `acp:AccessControl`, lossless `.q42` <-> `.ttl`/`.nq` roundtrip provenance) aligned with `lod-cloud/solid_exit_exporter.py`.",
+    "**[193-Row Deliverable Dossier (`dossier/claims.json`)]** Populate/refresh pinned catalogue `2026-10-24.2` deliverable ledger (`model-completion-claims.md`).",
+    "**[Spatial Acoustic Profile (`.qac`)]** Synthesize operational/vocal acoustic container `dist/skid-mod-oil-press-audio.qac` (`hypermedia.acoustics.encode_aac` + PGA spatial zone)."
+  ]
+}
