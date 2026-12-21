@@ -32,3 +32,13 @@ artifacts:
   gtop_q42: "dist/skid-mod-oil-press-gtop.q42"
   index_q42: "dist/index.q42"
   artefact_q42: "dist/artefact.q42"
+odrl_policy:
+  policy_id: "PC-PAYDOWN-1.0"
+  attribution_required: true
+  free_for_natural_persons: true
+  perpetual_fees_prohibited: true
+  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
+maturity_tier: "M0"
+provenance:
+  was_derived_from: "urn:sha256:83f8af928d2a3f6bd8bdc286637857eb7ba2d56043025c76991c4e4c1ea6528f"
+  pre_upgrade_sha256: "83f8af928d2a3f6bd8bdc286637857eb7ba2d56043025c76991c4e4c1ea6528f"
