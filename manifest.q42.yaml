@@ -1,44 +1,70 @@
-@context:
-  qualia: "https://qualiadb.org/ontology#"
-  poiesis: "https://qualia.poiesis.org/ontology#"
-  dcterms: "http://purl.org/dc/terms/"
-schema: "yaml-ld-q42/v2"
-"@id": "https://qualia.poiesis.org/entities/skid-mod-oil-press"
-"@type": "poiesis:EngineeredArtefactTwin"
-domain: "made_world"
+'@context':
+  qualia: https://ns.civics.au/qualiadb/ontology#
+  poiesis: https://ns.civics.au/poiesis/ontology#
+  dcterms: http://purl.org/dc/terms/
+schema: yaml-ld-q42/v2
+'@id': https://qualia.poiesis.org/entities/skid-mod-oil-press
+'@type': poiesis:EngineeredArtefactTwin
+domain: made_world
 fiction: true
 export_ai_tools: true
-dcterms:title: "Skid Mod Oil Press"
-dcterms:creator: "Timothy Charles Holborn"
-dcterms:license: "CC-BY-NC-ND-4.0"
+dcterms:title: Skid Mod Oil Press
+dcterms:creator: Timothy Charles Holborn
+dcterms:license: CC-BY-NC-ND-4.0
 human_rights_governance:
-  agreement_basis: "Permissive Commons & UDHR Article 27(2) / ICESCR Article 15(1)(c)"
+  agreement_basis: Permissive Commons & UDHR Article 27(2) / ICESCR Article 15(1)(c)
   moral_rights_protected: true
 computational_strata:
-  L0: "structural_foundation_grade_and_material_continuum_m64"
-  L1: "pga_skl2_articulated_mechanism_xpbd_and_gtop_spatial_ports"
-  L2: "thermal_fluid_bus_and_service_wear_morph_dynamics"
-  L3: "alloy_timber_ceramic_polymer_surface_chemistry"
-  L4: "biocompatible_sanitation_food_and_water_stewardship_hygiene"
-  L5: "community_grounds_circular_resource_and_socket_ecology"
-  L6_QuantumPhysics: "principled_bsdf_photonic_pbr_and_telemetry_emf_coupling"
+  L0: structural_foundation_grade_and_material_continuum_m64
+  L1: static_rigid_pga_bounds_and_gtop_spatial_ports
+  L2: thermal_fluid_bus_and_service_wear_morph_dynamics
+  L3: alloy_timber_ceramic_polymer_surface_chemistry
+  L4: biocompatible_sanitation_food_and_water_stewardship_hygiene
+  L5: community_grounds_circular_resource_and_socket_ecology
+  L6_QuantumPhysics: principled_bsdf_photonic_pbr_and_telemetry_emf_coupling
 artifacts:
-  hmc: "dist/skid-mod-oil-press.hmc"
-  primary_10d: "dist/skid-mod-oil-press-pbr.10d"
+  hmc: dist/skid-mod-oil-press.hmc
+  primary_10d: dist/skid-mod-oil-press-pbr.10d
   lods:
-    - "dist/lods/lod0.10d"
-    - "dist/lods/lod1.10d"
-    - "dist/lods/lod2.10d"
-  gtop_q42: "dist/skid-mod-oil-press-gtop.q42"
-  index_q42: "dist/index.q42"
-  artefact_q42: "dist/artefact.q42"
+  - dist/lods/lod0.10d
+  - dist/lods/lod1.10d
+  - dist/lods/lod2.10d
+  index_q42: dist/index.q42
+  artefact_q42: dist/artefact.q42
+  gtop_cborld: dist/skid-mod-oil-press.gtop.cborld
+  custodianship_n3: source/custodianship.n3
+  derivatives:
+  - dist/derivatives/film.10d
+  - dist/derivatives/game.10d
+  - dist/derivatives/cartoon.10d
+  actuation_vibe: source/actuation.vibe
+  actuation_vbc: dist/actuation.vbc
 odrl_policy:
-  policy_id: "PC-PAYDOWN-1.0"
+  policy_id: PC-PAYDOWN-1.0
   attribution_required: true
   free_for_natural_persons: true
   perpetual_fees_prohibited: true
-  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
-maturity_tier: "M0"
+  author_attribution: Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)
+maturity_tier: M0
 provenance:
-  was_derived_from: "urn:sha256:83f8af928d2a3f6bd8bdc286637857eb7ba2d56043025c76991c4e4c1ea6528f"
-  pre_upgrade_sha256: "83f8af928d2a3f6bd8bdc286637857eb7ba2d56043025c76991c4e4c1ea6528f"
+  was_derived_from: urn:sha256:83f8af928d2a3f6bd8bdc286637857eb7ba2d56043025c76991c4e4c1ea6528f
+  pre_upgrade_sha256: 83f8af928d2a3f6bd8bdc286637857eb7ba2d56043025c76991c4e4c1ea6528f
+spatial_boundaries:
+  aabb_min_m:
+  - -0.86
+  - 0.0
+  - -1.02
+  aabb_max_m:
+  - 0.86
+  - 1.95
+  - 1.02
+  coordinate_frame: right_handed_y_up_meters
+multi_scale_layers:
+- L0Continuum
+- L1RigidArticulatedPgaXpbd
+- L2SoftBodyFluid
+- L3MolecularChemical
+- L4CellularBiological
+- L5EcologicalGeomorphic
+- L6QuantumPhysics
+human_review_status: PENDING_HUMAN_REVIEW

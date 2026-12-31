@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 68096,
-    "path": "\\\\?\\C:\\github\\poiesis\\skid-mod-oil-press\\dist\\skid-mod-oil-press.10d",
+    "path": "\\/?/<workspace>/poiesis/skid-mod-oil-press/dist/skid-mod-oil-press.10d",
     "sha256": "71e37bcd18bf441a9248ecd50c239a993d5e671fec59cb5fee86caf628ba1218"
   },
   "textures": {

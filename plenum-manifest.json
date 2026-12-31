@@ -91,7 +91,7 @@
     },
     "surface_materials": [
       {
-        "tag": "ecopunk:Mat_prop_structure",
+        "tag": "civics:Mat_prop_structure",
         "traction": 0.7
       }
     ],
@@ -107,11 +107,7 @@
     }
   },
   "kinematics_animation": {
-    "rig": {
-      "section": "SKL2",
-      "joint_count": 3,
-      "root_joint_index": 0
-    },
+    "rig": null,
     "ik_targets": [],
     "secondary_motion": {
       "spring_chains": [],
@@ -132,7 +128,7 @@
         }
       }
     },
-    "not_applicable_reason": null
+    "not_applicable_reason": "Static rigid asset; SKL1/SKL2 stripped in W5-Poi-3."
   },
   "interactions_affordances": {
     "trigger_volumes": [

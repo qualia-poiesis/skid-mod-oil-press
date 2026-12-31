@@ -1,6 +1,6 @@
 # Asset Upgrade & Publication Audit — `skid-mod-oil-press`
 
-- **Local Path:** `C:\github\poiesis\skid-mod-oil-press`
+- **Local Path:** `<workspace>/poiesis\skid-mod-oil-press`
 - **Target GitHub Repository:** `https://github.com/qualia-poiesis/skid-mod-oil-press` (**NOT ON GITHUB**)
 - **Asset Family:** `modular_iso20_skid`
 - **Assigned Execution Batch:** **Wave 5 — ISO-20 Modular Skids & Synfuel Process Twins**
@@ -38,7 +38,7 @@
 - **QUDT Physical Units:** `True` | **Human-Being Grounding (`selfhood.n3` / `agency.n3`):** `False` | **W3C Solid Exit Metadata:** `False`
 - **Google Colab High-RAM Ontology Burst Candidate (`synth colab`):** `True` *(strictly native QualiaDB/Synth runtime, `disallow_third_party_rdf_engines: true`)*
 
-### Recommended External Ontology Bindings (`C:\github\lod-cloud\lod-q42-ontology-index.jsonld`)
+### Recommended External Ontology Bindings (`<workspace>/lod-cloud\lod-q42-ontology-index.jsonld`)
 - **`bioportal-chebi`** (*Chemical entities of biological interest*, tier `T1_DirectQ42Ready`, migrate OWL -> SHACL+N3, **Colab High-RAM Burst**)
 - **`bioportal-mat`** (*Minimal anatomical terminology*, tier `T3_BioPortalApiReady`, migrate OWL -> SHACL+N3)
 - **`enipedia`** (*Enipedia - Energy Industry Data*, tier `T1_DirectQ42Ready`, direct RDF/N3/SHACL, **Colab High-RAM Burst**)

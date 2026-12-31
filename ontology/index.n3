@@ -1,4 +1,4 @@
-@prefix qualia: <https://qualiadb.org/ontology#> .
+@prefix qualia: <https://ns.civics.au/qualiadb/ontology#> .
 @prefix poiesis: <https://qualia.poiesis.org/ontology#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .

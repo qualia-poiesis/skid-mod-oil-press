@@ -1,0 +1,43 @@
+# Skid Mod Oil Press — Source Custodianship Charter (4-Profile Human-Rights Governance)
+# Copyright (c) 2026 Timothy Charles Holborn. Licensed under CC BY-NC-ND 4.0
+@prefix charter: <https://ns.civics.au/poiesis/charter/> .
+@prefix spc:     <https://ns.civics.au/ontology/permissive-commons#> .
+@prefix qualia:  <https://ns.civics.au/qualiadb/ontology#> .
+@prefix poiesis: <https://ns.civics.au/poiesis/ontology#> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ns.civics.au/poiesis/entities/skid-mod-oil-press> a charter:CustodialArtefact ;
+    dct:title "Skid Mod Oil Press" ;
+    dct:creator "Timothy Charles Holborn" ;
+    dct:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
+    qualia:humanReviewStatus "PENDING_HUMAN_REVIEW" ;
+    charter:epochValidFrom "2013"^^xsd:integer ;
+    charter:epochValidTo "2026"^^xsd:integer ;
+    charter:hasProfile <https://ns.civics.au/poiesis/entities/skid-mod-oil-press#profile-natural-person> ,
+        <https://ns.civics.au/poiesis/entities/skid-mod-oil-press#profile-community-steward> ,
+        <https://ns.civics.au/poiesis/entities/skid-mod-oil-press#profile-public-institution> ,
+        <https://ns.civics.au/poiesis/entities/skid-mod-oil-press#profile-permissive-commons> ;
+    poiesis:hasBoundaryGraph <https://ns.civics.au/poiesis/entities/skid-mod-oil-press#gtop-cborld> .
+
+<https://ns.civics.au/poiesis/entities/skid-mod-oil-press#profile-natural-person> a charter:CustodianshipProfile ;
+    charter:profileIndex 1 ;
+    charter:holderClass charter:NaturalPerson ;
+    charter:protects charter:HumanDignity, charter:HumanAgency, charter:MoralRights, charter:Selfhood ;
+    charter:legalBasis "UDHR Article 27(2); ICESCR Article 15(1)(c)" .
+
+<https://ns.civics.au/poiesis/entities/skid-mod-oil-press#profile-community-steward> a charter:CustodianshipProfile ;
+    charter:profileIndex 2 ;
+    charter:holderClass charter:CommunitySteward ;
+    charter:protects charter:Custodianship, spc:PermissiveCommons .
+
+<https://ns.civics.au/poiesis/entities/skid-mod-oil-press#profile-public-institution> a charter:CustodianshipProfile ;
+    charter:profileIndex 3 ;
+    charter:holderClass charter:PublicInstitution ;
+    charter:civicVersusCivics "REQ-CIVICS-001" .
+
+<https://ns.civics.au/poiesis/entities/skid-mod-oil-press#profile-permissive-commons> a charter:CustodianshipProfile ;
+    charter:profileIndex 4 ;
+    charter:holderClass spc:PermissiveCommons ;
+    dct:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
+    charter:note "Public reuse under Permissive Commons (PC-PAYDOWN-1.0) and CC BY-NC-ND 4.0." .
