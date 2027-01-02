@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 76160,
-    "path": "\\\\?\\C:\\github\\poiesis\\skid-mod-oil-press\\dist\\skid-mod-oil-press.10d",
+    "path": "skid-mod-oil-press/dist/skid-mod-oil-press.10d",
     "sha256": "0d448ec63c730c2cf2e0be1b84451a5ed1c38d627cb620e58017aa38c61468d2"
   },
   "textures": {
     "asset_key": "outputs/skid-mod-oil-press.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\skid-mod-oil-press\\dist\\skid-mod-oil-press.hmc",
+    "hmc_path": "skid-mod-oil-press/dist/skid-mod-oil-press.hmc",
     "hmc_sha256": "fd2483a29138bdff8c0fd2e7b61c0bbca1234fec4952c2f633c8484fb40e6ce0",
     "requested": 0,
     "resident": 0
